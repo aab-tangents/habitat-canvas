@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --surface: #fbf8fc;
+  --surface-low: #f5f3f6;
+  --surface-lowest: #ffffff;
+  --primary: #1b1b1e;
+  --secondary: #2f6671;
+  --secondary-container: #b2e8f6;
+  --cta-gradient: linear-gradient(135deg, #2f6671, #b2e8f6);
+  --glass-bg: rgba(251, 248, 252, 0.8);
+  --shadow: 0 16px 32px rgba(27, 27, 30, 0.04);
+  --radius: 0.375rem;
+  --ghost-border: rgba(27, 27, 30, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: var(--surface);
+  color: var(--primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+}
